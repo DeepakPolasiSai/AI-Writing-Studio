@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  ai-writing-assistant:
+    build:
+        context: .
+        dockerfile: Dockerfile
+    image: ai-writing-assistant
+    container_name: ai-assistant
+    env_file:
+      - .env.local
+    ports:
+      - 3001:3000
+
